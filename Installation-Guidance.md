@@ -324,3 +324,10 @@ CocoaPods is a dependency manager for Cocoa projects. For usage and installation
 ## Private Secret Key checksum validation formula
 
     chksum = MD5(mp_merchant_ID + results.msgType + results.txn_ID + results.amount + results.status_code + merchant_private_secret_key)
+
+## Apple Pay Configuration
+
+[RMS Mobile XDK X ApplePay](https://github.com/RazerMS/Documentation-RazerMS_API_Spec/blob/main/RMS%20Mobile%20XDK%20X%20ApplePay.pdf)
+
+
+
