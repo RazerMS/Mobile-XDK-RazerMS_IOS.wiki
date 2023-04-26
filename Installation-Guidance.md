@@ -4,7 +4,7 @@
 
 CocoaPods is a dependency manager for Cocoa projects. For usage and installation instructions, visit their website. To integrate RMS XDK into your Xcode project using CocoaPods, specify it in your Podfile:
 
-    Step 1 - pod 'rms-mobile-xdk-cocoapods', '~> 3.29.1'
+    Step 1 - pod 'rms-mobile-xdk-cocoapods', '~> 3.32.1'
     Step 2a - Create bridging header if using Swift.
     Step 2b - Insert #import <MOLPayXDK/MOLPayLib.h> to bridging header.
 
@@ -140,6 +140,9 @@ CocoaPods is a dependency manager for Cocoa projects. For usage and installation
     
         // Optional for channels restriction, this option has less priority than mp_allowed_channels.
         @"mp_disabled_channels": [NSArray arrayWithObjects:@"credit", nil]
+
+        // Optional, allow to enable ApplePay Channel
+        @"mp_ap_merchant_ID": @"",
     };
 
 ### For Swift
@@ -235,7 +238,10 @@ CocoaPods is a dependency manager for Cocoa projects. For usage and installation
         "mp_card_list_disabled": NSNumber.init(booleanLiteral:true),
     
         // Optional for channels restriction, this option has less priority than mp_allowed_channels.
-        "mp_disabled_channels": ["credit"]        
+        "mp_disabled_channels": ["credit"]   
+
+        // Optional, allow to enable ApplePay Channel
+        "mp_ap_merchant_ID": "",     
     ]
 
 ## Start the payment module
